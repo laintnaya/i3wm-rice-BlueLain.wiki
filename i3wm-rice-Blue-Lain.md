@@ -1,4 +1,4 @@
-# **i3wn rice Blue Lain inspired from Serial Experiments Lain**
+### i3wn rice Blue Lain inspired from Serial Experiments Lain
 
 screenshoot:
 ![i3wm Lain](https://i.imgur.com/oRUP5wQ.png?1)
